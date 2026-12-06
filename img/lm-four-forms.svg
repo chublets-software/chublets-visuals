@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="750" viewBox="0 0 950 750"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:creator>Florian Thiery</dc:creator><dc:rights>CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)</dc:rights></metadata><style>@font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Regular.ttf"); font-weight: 400; } @font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Bold.ttf"); font-weight: 700; }</style><g transform="translate(10,10)"><rect x="0" y="0" width="430" height="330" rx="12" fill="#ffffff" stroke="#0E7A6E" stroke-width="2.4"/>
+<text x="16" y="28" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#0E7A6E" text-anchor="start">1  A row in open-archaeo</text>
+<text x="16" y="56" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#0E7A6E" text-anchor="start">item_name</text>
+<text x="134" y="56" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">Alligator</text>
+<text x="16" y="86" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#0E7A6E" text-anchor="start">category</text>
+<text x="134" y="86" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">Standalone software</text>
+<text x="16" y="116" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#0E7A6E" text-anchor="start">github</text>
+<text x="134" y="116" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">github.com/leiza-rse/alligator</text>
+<text x="16" y="146" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#0E7A6E" text-anchor="start">website</text>
+<text x="134" y="146" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">tools.leiza.de/alligator/</text>
+<text x="16" y="176" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#0E7A6E" text-anchor="start">author1_name</text>
+<text x="134" y="176" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">f‌lorianthiery</text>
+<text x="16" y="206" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#0E7A6E" text-anchor="start">author2_name</text>
+<text x="134" y="206" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">Allard Mees</text>
+<text x="16" y="236" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#0E7A6E" text-anchor="start">tag1</text>
+<text x="134" y="236" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">Statistical analysis</text>
+<text x="16" y="266" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#0E7A6E" text-anchor="start">tag2</text>
+<text x="134" y="266" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">Schemas and ontologies</text>
+<text x="16" y="310" font-family="Fira Sans, sans-serif" font-size="12.5" font-style="italic" fill="#5B5568" text-anchor="start">Flat text in a CSV f‌ile, no identif‌iers.</text>
+<rect x="500" y="0" width="430" height="330" rx="12" fill="#ffffff" stroke="#3B1F4A" stroke-width="2.4"/>
+<text x="516" y="28" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#3B1F4A" text-anchor="start">2  An item in Wikidata</text>
+<rect x="516" y="44" width="77" height="22.5" rx="11.25" fill="#fbbf24"/><text x="554.5" y="59.62" font-family="Fira Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1E1425" text-anchor="middle">Q74004218</text>
+<text x="516" y="100" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#1E1425" text-anchor="start">Alligator - Allen Transformer</text>
+<text x="516" y="136" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">A label, a description and statements,</text>
+<text x="516" y="156" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">kept in the open and open to anyone.</text>
+<text x="516" y="210" font-family="Fira Sans, sans-serif" font-size="12.5" font-style="italic" fill="#5B5568" text-anchor="start">A stable public identif‌ier that others can cite.</text>
+<rect x="0" y="400" width="430" height="330" rx="12" fill="#ffffff" stroke="#B8862E" stroke-width="2.4"/>
+<text x="16" y="428" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#B8862E" text-anchor="start">3  A chublet in the federation Wikibase</text>
+<rect x="16" y="444" width="41.38" height="22.5" rx="11.25" fill="#fbbf24"/><text x="36.69" y="459.62" font-family="Fira Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1E1425" text-anchor="middle">Q811</text>
+<text x="16" y="496" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#B8862E" text-anchor="start">instance of</text>
+<text x="138" y="496" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">software, utility software, Little Minion, chublet</text>
+<text x="16" y="523" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#B8862E" text-anchor="start">collection</text>
+<text x="138" y="523" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">open-archaeo (Repository)</text>
+<text x="16" y="550" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#B8862E" text-anchor="start">licence</text>
+<text x="138" y="550" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">MIT License</text>
+<text x="16" y="577" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#B8862E" text-anchor="start">developer</text>
+<text x="138" y="577" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">Leibniz-Zentrum für Archäologie</text>
+<text x="16" y="604" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#B8862E" text-anchor="start">main subject</text>
+<text x="138" y="604" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">Chronological modelling</text>
+<text x="16" y="631" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#B8862E" text-anchor="start">source code</text>
+<text x="138" y="631" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">github.com/RGZM/alligator</text>
+<text x="16" y="658" font-family="Fira Sans, sans-serif" font-size="12" font-weight="700" fill="#B8862E" text-anchor="start">Wikidata equiv.</text>
+<text x="138" y="658" font-family="Fira Sans, sans-serif" font-size="12.5" fill="#1E1425" text-anchor="start">Q74004218</text>
+<text x="16" y="695" font-family="Fira Sans, sans-serif" font-size="12.5" font-style="italic" fill="#5B5568" text-anchor="start">Each statement can carry references.</text>
+<rect x="500" y="400" width="430" height="330" rx="12" fill="#ffffff" stroke="#2A5F8A" stroke-width="2.4"/>
+<text x="516" y="428" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#2A5F8A" text-anchor="start">4  The same item in wikibase-static</text>
+<rect x="516" y="444" width="66.62" height="22.5" rx="11.25" fill="#fbbf24"/><text x="549.31" y="459.62" font-family="Fira Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1E1425" text-anchor="middle">chb:Q359</text>
+<rect x="516" y="490" width="398" height="128" rx="8" fill="#f1f5f9"/>
+<text x="526" y="514" font-family="Fira Sans, sans-serif" font-size="11.5" fill="#1E1425" text-anchor="start">chb:Q359  rdfs:label  "Alligator - Allen Transformer"@en ;</text>
+<text x="526" y="536" font-family="Fira Sans, sans-serif" font-size="11.5" fill="#1E1425" text-anchor="start">          chbt:P2    chb:Q106 ;</text>
+<text x="526" y="558" font-family="Fira Sans, sans-serif" font-size="11.5" fill="#1E1425" text-anchor="start">          chbt:P117  chb:Q126 ;</text>
+<text x="526" y="580" font-family="Fira Sans, sans-serif" font-size="11.5" fill="#1E1425" text-anchor="start">          chbt:P125  &lt;https://github.com/RGZM/alligator&gt; ;</text>
+<text x="526" y="602" font-family="Fira Sans, sans-serif" font-size="11.5" fill="#1E1425" text-anchor="start">          ...</text>
+<text x="516" y="652" font-family="Fira Sans, sans-serif" font-size="12.5" font-style="italic" fill="#5B5568" text-anchor="start">The data of the Wikibase as RDF in the Wikibase model,</text>
+<text x="516" y="671" font-family="Fira Sans, sans-serif" font-size="12.5" font-style="italic" fill="#5B5568" text-anchor="start">published as pages and a Turtle f‌ile; the query editor</text>
+<text x="516" y="690" font-family="Fira Sans, sans-serif" font-size="12.5" font-style="italic" fill="#5B5568" text-anchor="start">runs over it in the browser.</text>
+<path d="M434,165 L486,165" fill="none" stroke="#5B5568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M496,165 L483,170.85 L483,159.15 z" fill="#5B5568"/>
+<path d="M434,565 L486,565" fill="none" stroke="#5B5568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M496,565 L483,570.85 L483,559.15 z" fill="#5B5568"/>
+<path d="M715,332 L715,365 L215,365 L215,388" fill="none" stroke="#5B5568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M215,397 L209.15,384 L220.85,384 z" fill="#5B5568"/></g></svg>

@@ -38,6 +38,9 @@ PITCH = 78
 ORDER_Q3_KIDS = ["Q105", "Q100", "Q1", "Q2"]
 
 
+ALLIGATOR_CLASSES = ("Q100", "Q102", "Q105", "Q106", "Q372")
+
+
 def _layout(M: model_data.Model) -> dict[str, tuple[int, float]]:
     """class id -> (column, row)."""
     kids: dict[str, list[str]] = {}
@@ -168,6 +171,11 @@ def build(M: model_data.Model) -> g.Canvas:
 
     for cid, (x, y, w) in box.items():
         _box(M, cid, x, y, w, cv)
+    # Alligator (Q359) is an instance of these classes: marked with an amber chip (CAA 2026 paper)
+    for cid in ALLIGATOR_CLASSES:
+        x, y, w = box[cid]
+        svg, _ = g.chip(x + w - 9, y + NODE_H - 29, "Alligator is one", 11.5, fill="#fbbf24", color="#000000", anchor_right=True)
+        cv.add(svg, x, y, x + w, y + NODE_H)
 
     # legend, in the free area right of the chublets classes
     n = model_data.caption_facts(M)
@@ -193,7 +201,9 @@ def build(M: model_data.Model) -> g.Canvas:
     out += g.text(lx, y + 38, "CIDOC CRM class (D14 Software), stated or inherited", 13.5, fill=INK)
     out += g.text(lx, y + 64, "Qn = class ID in the chublets Wikibase;", 13.5, fill=INK)
     out += g.text(lx, y + 82, "Wikidata Qn = equivalent class (P4) in Wikidata", 13.5, fill=INK)
-    cv.add(out, lx, ly, lx + 370, y + 88)
+    svg3, _ = g.chip(lx, y + 100, "Alligator is one", 11.5, fill="#fbbf24", color="#000000")
+    out += svg3 + g.text(lx, y + 140, "Alligator (Q359) is an instance of this class (P2)", 13.5, fill=INK)
+    cv.add(out, lx, ly, lx + 370, y + 146)
     return cv
 
 

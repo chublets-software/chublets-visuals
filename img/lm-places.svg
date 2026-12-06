@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360.3" viewBox="0 0 1120 360.3"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:creator>Florian Thiery</dc:creator><dc:rights>CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)</dc:rights></metadata><style>@font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Regular.ttf"); font-weight: 400; } @font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Bold.ttf"); font-weight: 700; }</style><g transform="translate(10,10)"><rect x="290" y="0" width="520" height="80" rx="12" fill="#f6f1f9" stroke="#3B1F4A" stroke-width="2.4"/>
+<text x="306" y="28" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#3B1F4A" text-anchor="start">chublets output</text>
+<text x="306" y="52" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Records of little minions with their sources, built from the open-archaeo list.</text>
+<rect x="0" y="150" width="340" height="190.3" rx="12" fill="#ffffff" stroke="#3B1F4A" stroke-width="2.4"/>
+<text x="16" y="178" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#3B1F4A" text-anchor="start">Wikidata</text>
+<text x="16" y="202" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">The public knowledge base. Holds the</text>
+<text x="16" y="221.57" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">community's item for a tool, such as Alligator, and</text>
+<text x="16" y="241.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">is the place others link to.</text>
+<text x="16" y="263.72" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Open to everyone, edited by anyone.</text>
+<path d="M394,80 L179.58,144.13" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M170,147 L180.78,137.67 L184.13,148.88 z" fill="#3B1F4A"/>
+<rect x="16" y="302.3" width="132.25" height="22.5" rx="11.25" fill="#fbbf24"/><text x="82.12" y="317.93" font-family="Fira Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1E1425" text-anchor="middle">Alligator: Q74004218</text>
+<rect x="380" y="150" width="340" height="190.3" rx="12" fill="#ffffff" stroke="#B8862E" stroke-width="2.4"/>
+<text x="396" y="178" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#B8862E" text-anchor="start">Federation Wikibase</text>
+<text x="396" y="202" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">chublets-wikibase.de, a temporary Wikibase of</text>
+<text x="396" y="221.57" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">the federation that takes over the chublets model</text>
+<text x="396" y="241.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">and the items.</text>
+<text x="396" y="263.72" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Editable, linked to Wikidata items by federation.</text>
+<path d="M550,80 L550,137" fill="none" stroke="#B8862E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M550,147 L544.15,134 L555.85,134 z" fill="#B8862E"/>
+<rect x="396" y="302.3" width="96.62" height="22.5" rx="11.25" fill="#fbbf24"/><text x="444.31" y="317.93" font-family="Fira Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1E1425" text-anchor="middle">Alligator: Q811</text>
+<rect x="760" y="150" width="340" height="190.3" rx="12" fill="#ffffff" stroke="#0E7A6E" stroke-width="2.4"/>
+<text x="776" y="178" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#0E7A6E" text-anchor="start">wikibase-static</text>
+<text x="776" y="202" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">A read-only copy of the same data as static</text>
+<text x="776" y="221.57" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">pages, served from GitHub Pages, with a query</text>
+<text x="776" y="241.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">editor that runs in the browser.</text>
+<text x="776" y="263.72" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Needs no server.</text>
+<path d="M706,80 L920.42,144.13" fill="none" stroke="#0E7A6E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M930,147 L915.87,148.88 L919.22,137.67 z" fill="#0E7A6E"/>
+<rect x="776" y="302.3" width="121.88" height="22.5" rx="11.25" fill="#fbbf24"/><text x="836.94" y="317.93" font-family="Fira Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1E1425" text-anchor="middle">Alligator: chb:Q359</text></g></svg>

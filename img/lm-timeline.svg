@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="464.18" viewBox="0 0 1160 464.18"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:creator>Florian Thiery</dc:creator><dc:rights>CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)</dc:rights></metadata><style>@font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Regular.ttf"); font-weight: 400; } @font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Bold.ttf"); font-weight: 700; }</style><g transform="translate(0,-32.7)"><path d="M20,250 L1140,250" fill="none" stroke="#3B1F4A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M1146,250 L1130,257.2 L1130,242.8 z" fill="#3B1F4A"/>
+<path d="M40,242 L40,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2018</text>
+<path d="M162.5,242 L162.5,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="162.5" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2019</text>
+<path d="M285,242 L285,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="285" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2020</text>
+<path d="M407.5,242 L407.5,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="407.5" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2021</text>
+<path d="M530,242 L530,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2022</text>
+<path d="M652.5,242 L652.5,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="652.5" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2023</text>
+<path d="M775,242 L775,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="775" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2024</text>
+<path d="M897.5,242 L897.5,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="897.5" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2025</text>
+<path d="M1020,242 L1020,258" fill="none" stroke="#3B1F4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1020" y="284" font-family="Fira Sans, sans-serif" font-size="15" font-weight="700" fill="#3B1F4A" text-anchor="middle">2026</text>
+<rect x="116.38" y="62.28" width="270" height="127.72" rx="12" fill="#ffffff" stroke="#0E7A6E" stroke-width="2.4"/>
+<text x="132.38" y="90.28" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#0E7A6E" text-anchor="start">December 2018: open-archaeo</text>
+<text x="132.38" y="114.28" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">The f‌irst commit of the community</text>
+<text x="132.38" y="133.85" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">inventory of open archaeological</text>
+<text x="132.38" y="153.42" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">software, started by Batist.</text>
+<path d="M156.38,190 L156.38,250" fill="none" stroke="#0E7A6E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="156.38" cy="250" r="9" fill="#0E7A6E"/>
+<rect x="410.38" y="42.7" width="270" height="147.3" rx="12" fill="#ffffff" stroke="#3B1F4A" stroke-width="2.4"/>
+<text x="426.38" y="70.7" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#3B1F4A" text-anchor="start">November 2019: the HSO</text>
+<text x="426.38" y="94.7" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">The f‌irst commit of the Hungry</text>
+<text x="426.38" y="114.27" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Squirrels Ontology, for little minions,</text>
+<text x="426.38" y="133.85" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">linked pipes and data dragons;</text>
+<text x="426.38" y="153.42" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">version 0.1 is archived on Zenodo.</text>
+<path d="M266.62,250 L266.62,216 L426.38,216 L426.38,190" fill="none" stroke="#3B1F4A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="266.62" cy="250" r="9" fill="#3B1F4A"/>
+<rect x="880" y="81.85" width="270" height="108.15" rx="12" fill="#ffffff" stroke="#3B1F4A" stroke-width="2.4"/>
+<text x="896" y="109.85" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#3B1F4A" text-anchor="start">CAA 2026, Vienna</text>
+<text x="896" y="133.85" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">The Little Minions session runs again;</text>
+<text x="896" y="153.42" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">chublets.software is presented.</text>
+<path d="M1020,190 L1020,250" fill="none" stroke="#3B1F4A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="1020" cy="250" r="9" fill="#3B1F4A"/>
+<rect x="10" y="320" width="330" height="166.88" rx="12" fill="#ffffff" stroke="#B8862E" stroke-width="2.4"/>
+<text x="26" y="348" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#B8862E" text-anchor="start">2018 and 2019: Java, EAA, CAA-UK, CAA</text>
+<text x="26" y="372" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Alligator starts in July 2018 as a Java web</text>
+<text x="26" y="391.57" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">application. It is f‌irst shown at the EAA in</text>
+<text x="26" y="411.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Barcelona in September 2018, then at CAA-UK in</text>
+<text x="26" y="430.72" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Edinburgh in October, and is presented in the</text>
+<text x="26" y="450.3" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">f‌irst Little Minions session at CAA 2019.</text>
+<path d="M123.3,250 L123.3,320" fill="none" stroke="#B8862E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="123.3" cy="250" r="6.5" fill="#B8862E"/>
+<path d="M140.45,250 L140.45,320" fill="none" stroke="#B8862E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="140.45" cy="250" r="6.5" fill="#B8862E"/>
+<path d="M162.5,250 L162.5,320" fill="none" stroke="#B8862E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="162.5" cy="250" r="6.5" fill="#B8862E"/>
+<path d="M101.25,250 L101.25,320" fill="none" stroke="#B8862E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="101.25" cy="250" r="9" fill="#B8862E"/>
+<rect x="395.37" y="320" width="250" height="127.72" rx="12" fill="#ffffff" stroke="#B8862E" stroke-width="2.4"/>
+<text x="411.37" y="348" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#B8862E" text-anchor="start">2021: R workf‌low</text>
+<text x="411.37" y="372" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">The correspondence analysis that</text>
+<text x="411.37" y="391.57" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">feeds Alligator is added as an R</text>
+<text x="411.37" y="411.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">workf‌low, alligator-ca.</text>
+<path d="M450.37,250 L450.37,320" fill="none" stroke="#B8862E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="450.37" cy="250" r="9" fill="#B8862E"/>
+<rect x="900" y="320" width="250" height="127.72" rx="12" fill="#ffffff" stroke="#B8862E" stroke-width="2.4"/>
+<text x="916" y="348" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#B8862E" text-anchor="start">2026: Python and four forms</text>
+<text x="916" y="372" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Alligator is ported to Python in the</text>
+<text x="916" y="391.57" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Alpaka framework, and its records</text>
+<text x="916" y="411.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">exist in four forms.</text>
+<path d="M1099.63,250 L1099.63,320" fill="none" stroke="#B8862E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<circle cx="1099.63" cy="250" r="9" fill="#B8862E"/>
+<path d="M346,383.86 L379.37,383.86" fill="none" stroke="#B8862E" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M389.37,383.86 L376.37,389.71 L376.37,378.01 z" fill="#B8862E"/>
+<path d="M651.37,383.86 L884,383.86" fill="none" stroke="#B8862E" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M894,383.86 L881,389.71 L881,378.01 z" fill="#B8862E"/></g></svg>

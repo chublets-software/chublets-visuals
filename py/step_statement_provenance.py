@@ -1,7 +1,7 @@
 """S10 -- how a statement carries its provenance.
 
-Left: the anatomy of one real statement (a version of SPARQLing Unicorn QGIS
-Plugin) with its qualifiers and its two reference groups. Right: how often the
+Left: the anatomy of one real statement (a version of Alligator, Q359)
+with its qualifiers and its two reference groups. Right: how often the
 Wikibase uses these parts -- statements by origin, statements with references and
 qualifiers, the most used qualifier properties.
 
@@ -26,7 +26,7 @@ import model_graphics as g  # noqa: E402
 from visuals_utils import CATEGORY_COLORS, INK, MUTED, tint  # noqa: E402
 
 NAME = "statement-provenance"
-ITEM, PROP, VALUE = "Q360", "software version identifier", "0.17.4"
+ITEM, PROP, VALUE = "Q359", "software version identifier", "1.1"
 ITM, PRP = g.SEM["instance"], g.SEM["propmeta"]
 DARK = "#b45309"
 ORIGINS = [("open-archaeo", "imported from the open-archaeo list", CATEGORY_COLORS[0]),
@@ -96,7 +96,7 @@ def build(M: model_data.Model) -> g.Canvas:
     # right: usage
     n = f["n_statements"]
     y = 30
-    out = g.text(X_R, 14, f"Use in the Wikibase ({n} statements)", 15, bold=True, fill=INK)
+    out = g.text(X_R, 14, f"Use in the demo Wikibase ({n} statements)", 15, bold=True, fill=INK)
     cv.add(out, X_R, 0, X_R + 420, 20)
 
     def bars(y, heading, rows):

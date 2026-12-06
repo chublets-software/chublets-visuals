@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1238" height="181.72" viewBox="0 0 1238 181.72"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:creator>Florian Thiery</dc:creator><dc:rights>CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)</dc:rights></metadata><style>@font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Regular.ttf"); font-weight: 400; } @font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Bold.ttf"); font-weight: 700; }</style><g transform="translate(10,10)"><rect x="0" y="0" width="270" height="161.72" rx="12" fill="#ffffff" stroke="#0E7A6E" stroke-width="2.4"/>
+<text x="16" y="28" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#0E7A6E" text-anchor="start">List it</text>
+<text x="16" y="52" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Add your tool to open-archaeo with a</text>
+<text x="16" y="71.58" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">name, a description, a repository and</text>
+<text x="16" y="91.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">a category.</text>
+<circle cx="244" cy="26" r="16" fill="#0E7A6E"/>
+<text x="244" y="32" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<path d="M274,80.86 L302,80.86" fill="none" stroke="#0E7A6E" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M312,80.86 L299,86.71 L299,75.01 z" fill="#0E7A6E"/>
+<rect x="316" y="0" width="270" height="161.72" rx="12" fill="#ffffff" stroke="#3B1F4A" stroke-width="2.4"/>
+<text x="332" y="28" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#3B1F4A" text-anchor="start">Find it in Wikidata</text>
+<text x="332" y="52" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Look for an existing Wikidata item for</text>
+<text x="332" y="71.58" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">the tool; the open-archaeo pipeline</text>
+<text x="332" y="91.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">reconciles entries against Wikidata.</text>
+<circle cx="560" cy="26" r="16" fill="#3B1F4A"/>
+<text x="560" y="32" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<path d="M590,80.86 L618,80.86" fill="none" stroke="#3B1F4A" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M628,80.86 L615,86.71 L615,75.01 z" fill="#3B1F4A"/>
+<rect x="632" y="0" width="270" height="161.72" rx="12" fill="#ffffff" stroke="#B8862E" stroke-width="2.4"/>
+<text x="648" y="28" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#B8862E" text-anchor="start">Describe it</text>
+<text x="648" y="52" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">The chublet record states what the</text>
+<text x="648" y="71.58" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">tool does, which task it serves, and</text>
+<text x="648" y="91.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">where each statement comes from.</text>
+<circle cx="876" cy="26" r="16" fill="#B8862E"/>
+<text x="876" y="32" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M906,80.86 L934,80.86" fill="none" stroke="#B8862E" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M944,80.86 L931,86.71 L931,75.01 z" fill="#B8862E"/>
+<rect x="948" y="0" width="270" height="161.72" rx="12" fill="#ffffff" stroke="#2A5F8A" stroke-width="2.4"/>
+<text x="964" y="28" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#2A5F8A" text-anchor="start">Check it</text>
+<text x="964" y="52" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">Open the page in the static copy and</text>
+<text x="964" y="71.58" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">query it by task; correct what is wrong</text>
+<text x="964" y="91.15" font-family="Fira Sans, sans-serif" font-size="13.5" fill="#1E1425" text-anchor="start">in the list.</text>
+<circle cx="1192" cy="26" r="16" fill="#2A5F8A"/>
+<text x="1192" y="32" font-family="Fira Sans, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">4</text></g></svg>
