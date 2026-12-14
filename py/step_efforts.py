@@ -20,22 +20,27 @@ NEUTRAL = CATEGORY_COLORS[5]
 
 def build():
     cv = g.Canvas()
-    bw, gap, vgap = 300, 56, 56
-    top = [("2019: Little Minions", ["sessions: a name and", "a community, no record"], FOUR_STEPS[0]["color"]),
+    bw, gap, vgap = 300, 56, 70
+    top = [("Little Minions", ["sessions: a name and", "a community, no record"], FOUR_STEPS[0]["color"]),
            ("Hungry Squirrels Ontology", ["a domain model in RDF,", "limited reach"], FOUR_STEPS[1]["color"]),
-           ("open-archaeo", ["a community list: coverage,", "flat table"], FOUR_STEPS[2]["color"])]
-    h, _ = oa.row(cv, 0, 0, top, bw, gap, NEUTRAL)
-    y2 = h + vgap; x3 = 2 * (bw + gap); x2 = bw + gap
-    for x, it in ((x3, ("Wikidata", ["global identifiers, queries,", "generic vocabulary"], FOUR_STEPS[3]["color"])),
-                  (x2, ("chublets.software", ["combines them: curated,", "domain-specific, linked"], NEUTRAL))):
-        svg, _ = fs._box(x, y2, bw, it[0], it[1], it[2], fill=0.9, size=15.5, min_h=h)
-        cv.add(svg, x, y2, x + bw, y2 + h)
-    a = fs._arrow(x3 + bw / 2, h + 3, x3 + bw / 2, y2 - 3, oa.MUTED, sw=3.5); cv.add(a, x3 + bw / 2 - 8, h, x3 + bw / 2 + 8, y2)
-    a = fs._arrow(x3 - 3, y2 + h / 2, x2 + bw + 3, y2 + h / 2, oa.MUTED, sw=3.5); cv.add(a, x2 + bw, y2 + h / 2 - 8, x3, y2 + h / 2 + 8)
-    x1 = 0
-    svg, _ = fs._box(x1, y2, bw, "find.software (planned)", ["cross-disciplinary discovery", "through Wikidata"], NEUTRAL, fill=0.9, size=15.5, min_h=h)
-    cv.add(svg, x1, y2, x1 + bw, y2 + h)
-    a = fs._arrow(x2 - 3, y2 + h / 2, x1 + bw + 3, y2 + h / 2, oa.MUTED, sw=3.5); cv.add(a, x1 + bw, y2 + h / 2 - 8, x2, y2 + h / 2 + 8)
+           ("open-archaeo", ["a community inventory:", "coverage, flat table"], FOUR_STEPS[2]["color"]),
+           ("Wikidata", ["global identifiers, queries,", "generic vocabulary"], FOUR_STEPS[3]["color"])]
+    h, centres = oa.row(cv, 0, 0, top, bw, gap, NEUTRAL, arrows=False)
+    y2 = h + vgap
+    total = 4 * bw + 3 * gap
+    x2 = (total - bw) / 2
+    svg, _ = fs._box(x2, y2, bw, "chublets.software", ["combines them: curated,", "domain-specific, linked"], NEUTRAL, fill=0.9, size=15.5, min_h=h)
+    cv.add(svg, x2, y2, x2 + bw, y2 + h)
+    # the four efforts are peers: a bracket joins them and one arrow leads to chublets.software
+    ym = h + vgap / 2
+    for c in centres:
+        cv.add(g.line([(c, h + 3), (c, ym)], oa.MUTED, sw=3.5), c - 8, h, c + 8, ym)
+    cv.add(g.line([(centres[0], ym), (centres[-1], ym)], oa.MUTED, sw=3.5), centres[0], ym - 8, centres[-1], ym + 8)
+    a = fs._arrow(total / 2, ym, total / 2, y2 - 3, oa.MUTED, sw=3.5); cv.add(a, total / 2 - 8, ym, total / 2 + 8, y2)
+    x4 = x2 + bw + gap
+    svg, _ = fs._box(x4, y2, bw, "find.software (planned)", ["cross-disciplinary discovery", "through Wikidata"], NEUTRAL, fill=0.9, size=15.5, min_h=h)
+    cv.add(svg, x4, y2, x4 + bw, y2 + h)
+    a = fs._arrow(x2 + bw + 3, y2 + h / 2, x4 - 3, y2 + h / 2, oa.MUTED, sw=3.5); cv.add(a, x2 + bw, y2 + h / 2 - 8, x4, y2 + h / 2 + 8)
     return cv
 
 

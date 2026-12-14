@@ -66,9 +66,10 @@ def _layout(M: model_data.Model) -> dict[str, tuple[int, float]]:
         pos[k] = (2, float(row))
         row += 1
     pos["Q100"] = (1, (first + row - 1) / 2)
-    pos["Q1"] = (1, float(row))
-    row += 1
-    pos["Q2"] = (1, float(row))
+    # Class and Property sit directly below software (its edges leave to the right, so the
+    # space below its box is free); the figure is two rows shorter than with a row of their own
+    pos["Q1"] = (1, pos["Q100"][1] + 1.0)
+    pos["Q2"] = (1, pos["Q100"][1] + 2.0)
     pos["Q106"] = (3, pos["Q101"][1])  # beside its second parent
     pos["Q3"] = (0, (pos["Q105"][1] + pos["Q2"][1]) / 2)
     assert set(pos) == set(M.classes), f"classes without a place: {set(M.classes) - set(pos)}"

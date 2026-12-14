@@ -77,9 +77,9 @@ def build() -> g.Canvas:
 
     w1, w2, gap = 170, 214, 40
     x2 = w1 + gap
-    svg, _ = fs._box(0, top, w1, "Repository", ["SPARQLing Unicorn", "on GitHub"], NEUTRAL, min_h=h)
+    svg, _ = fs._box(0, top, w1, "Repository", ["SPARQLing Unicorn", "on GitHub"], NEUTRAL, min_h=h, vcenter=True)
     cv.add(svg, 0, top, w1, top + h)
-    svg, _ = fs._box(x2, top, w2, "CoMET-RS", ["metadata with source", "and confidence"], INGEST, min_h=h)
+    svg, _ = fs._box(x2, top, w2, "CoMET-RS", ["metadata with source", "and confidence"], INGEST, min_h=h, vcenter=True)
     cv.add(svg, x2, top, x2 + w2, top + h)
     cv.add(fs._arrow(w1 + 3, mid, x2 - 3, mid, oa.MUTED, sw=3.5), w1, mid - 8, x2, mid + 8)
 
@@ -88,11 +88,11 @@ def build() -> g.Canvas:
     bus = x2 + w2 + 30
     cards = (
         ("ConnOSS metadata", "CoMET-RS",
-         ['"@type": "Software",', '"name": "sparqlunicornGoesGIS",', '"softwareVersion": "0.17.2",',
+         ['"@type": "Software",', '"name": "sparqlunicornGoesGIS",', '"softwareVersion": "0.17.4",',
           '"license": {"name": "GNU General Public License v2.0"'],
          INGEST, lambda y: _connoss(xc + 14, y + 26, 72)),
         ("CodeMeta", "CoMET-RS",
-         ['"@type": "SoftwareSourceCode",', '"name": "sparqlunicornGoesGIS",', '"version": "0.17.2",',
+         ['"@type": "SoftwareSourceCode",', '"name": "sparqlunicornGoesGIS",', '"version": "0.17.4",',
           '"license": {"name": "GNU General Public License v2.0"'],
          INGEST, lambda y: _badge(xc + 50, y + 68, "CodeMeta", 15)),
         ("QuickStatements (Wikidata)", "export",
