@@ -428,7 +428,7 @@ def t_classes(M: model_data.Model) -> Table:
         rows.append(_r(c.id, c.label, origin[c.origin], parents, c.twin or DASH, crm_cell))
     cap = (
         f"The {len(M.classes)} classes of the chublets Wikibase: origin, parent class(es) (P1), Wikidata equivalent (P4) and CIDOC CRM class "
-        f"(crmdig:D14 is given for two classes; the others inherit it). Classes marked Wikidata stub were taken over from Wikidata as stubs."
+        f"(crmdig:D14 is given for two classes; the other classes inherit it, except the three technical classes Q1 to Q3). Classes marked Wikidata stub were taken over from Wikidata as stubs."
     )
     cols = [Col("ID"), Col("Label", width=0.14), Col("Origin", width=0.12), Col("Parent class", width=0.19), Col("Wikidata"), Col("CRM class", width=0.17)]
     return Table("table-classes", "tab:classes", "Classes", cap, cols, rows, size=r"\footnotesize", sources=("chublets-wikibase-demo", "wikibase-static"))
